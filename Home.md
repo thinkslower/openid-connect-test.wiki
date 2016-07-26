@@ -181,8 +181,8 @@ Response:
 
 Local client send authenticate request with credentials to OP and get tokens
 Request:
-``` http
-POST /c2id/token HTTP/1.1
+``` json
+POST /c2id/token HTTP/1.1    ### The uri should come from discovered endpoints
 Host: 10.247.99.40:8080
 Content-Type: application/x-www-form-urlencoded
 Cache-Control: no-cache
